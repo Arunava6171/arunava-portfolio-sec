@@ -1,16 +1,10 @@
-body {
-  margin: 0;
-  font-family: 'Segoe UI', sans-serif;
-  background: linear-gradient(to right, #2c0f1f, #0f0f0f);
-  color: #f0f0f0;
-}
 
 header nav ul {
   display: flex;
   justify-content: center;
   list-style: none;
   padding: 1rem;
-  background-color: #111;
+  background-color: #0F172A;
 }
 
 nav ul li {
@@ -18,7 +12,7 @@ nav ul li {
 }
 
 nav ul li a {
-  color: #ccc;
+  color: #f0eded;
   text-decoration: none;
   font-weight: bold;
 }
@@ -38,8 +32,8 @@ nav ul li a:hover {
   width: 200px;
   height: 200px;
   border-radius: 50%;
-  border: 4px solid #ff4c4c;
-  box-shadow: 0 0 15px #ff4c4c;
+  border: 4px solid #b8bcc2;
+  box-shadow: 0 0 15px #28384d;
 }
 
 .social-icons {
@@ -104,21 +98,21 @@ body {
 /* BASE STYLES & THEME VARIABLES */
 :root {
   /* DARK THEME (Default) */
-  --bg-primary: #121212;
-  --bg-secondary: #1e1e1e;
-  --text-primary: #ffffff;
+  --bg-primary: #0F172A;
+  --bg-secondary: #0F172A;
+  --text-primary: #fefcfc;
   --text-secondary: #cccccc;
-  --accent-color: #e3004b; /* Crimson/Magenta */
-  --shadow-color: rgba(0, 0, 0, 0.5);
-  --border-color: #333;
+  --accent-color: #283e5b; 
+  --shadow-color: rgba(0, 0, 0, 0.382);
+  --border-color: #0d0d0d;
 }
 
 body[data-theme="light"] {
   /* LIGHT THEME */
   --bg-primary: #ffffff;
-  --bg-secondary: #f0f0f0;
+  --bg-secondary: #f2e5e5;
   --text-primary: #121212;
-  --text-secondary: #555555;
+  --text-secondary: #938e8e;
   --accent-color: #007bff; /* A nice blue for light theme contrast */
   --shadow-color: rgba(0, 0, 0, 0.1);
   --border-color: #dddddd;
@@ -159,7 +153,7 @@ nav {
 nav ul {
   display: flex;
   list-style: none;
-  gap: 2rem;
+  gap: 1.5rem;
 }
 
 nav a {
