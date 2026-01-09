@@ -115,21 +115,31 @@
     </section>
 
     <section id="contact" class="content-section">
-      <h2>Get In Touch</h2>
-      <p>I am currently open to new opportunities. Let's connect and discuss how my skills can benefit your team.</p>
-      <form class="contact-form" action="your-form-submission-url" method="POST">
-        <input type="text" name="name" placeholder="Your Name" required>
-        <input type="email" name="email" placeholder="Your Email" required>
-        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
-        <button type="submit" class="btn primary-btn">Send Message</button>
-      </form>
-    </section>
+    <h2>Get In Touch</h2>
+    <p>I am currently open to new opportunities. Let's connect and discuss about how my skills can benefit your team.</p>
+  
+     <form id="contactForm" class="contact-form">
+     <input type="text" id="userName" name="name" placeholder="Your Name" required>
+     <input type="email" id="userEmail" name="email" placeholder="Your Email" required>
+     <textarea id="userMessage" name="message" placeholder="Your Message" rows="5" required></textarea>
+     <button type="submit" id="submitBtn" class="btn primary-btn">Send Message</button>
+     <p id="formStatus" style="margin-top: 15px; text-align: center; font-weight: bold;"></p>
+
+  </form>
+  </section>
   </main>
 
   <footer>
     <p>&copy; 2025 Arunava Biswas. Crafted with <i class="fas fa-heart"></i> and Code.</p>
   </footer>
   
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/emailjs.min.js"></script>
+  <script type="text/javascript">
+   (function(){
+      // 2. Initialize with your Public Key (find this in EmailJS Account > API Keys)
+      emailjs.init("p-A6JcIll_xSCZfn0"); 
+   })();
+</script>
   <script src="script.js"></script>
 </body>
 </html>

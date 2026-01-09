@@ -68,4 +68,47 @@ window.addEventListener('scroll', () => {
       link.classList.add('active');
     }
   });
+  
+  // --- 4. EmailJS Contact Form Logic ---
+const contactForm = document.getElementById('contactForm');
+const submitBtn = document.getElementById('submitBtn');
+const formStatus = document.getElementById('formStatus');
+
+if (contactForm) {
+  contactForm.addEventListener('submit', function(e) {
+    e.preventDefault(); // Stop page reload
+
+    // 1. Immediate UI Feedback
+    submitBtn.innerText = "Sending...";
+    submitBtn.disabled = true;
+    formStatus.innerText = "Please wait, sending your message...";
+    formStatus.style.color = "#888"; // Neutral color while sending
+
+    // 2. The Actual Send Call
+    // Replace 'YOUR_SERVICE_ID' and 'YOUR_TEMPLATE_ID' with your actual IDs
+    emailjs.sendForm('arunavabi08@gmail.com', 'template_5u93qfm', this)
+      .then(() => {
+        // SUCCESS STATE
+        formStatus.innerText = "Sent Successfully! I'll get back to you soon.";
+        formStatus.style.color = "#2dd4bf"; // Teal/Green success color
+        contactForm.reset(); // Clear the form
+      })
+      .catch((error) => {
+        // ERROR STATE
+        console.error("EmailJS Error Details:", error);
+        formStatus.innerText = "Error: Couldn't send message. Please try again.";
+        formStatus.style.color = "#f87171"; // Red error color
+      })
+      .finally(() => {
+        // 3. Reset Button State (Always runs)
+        submitBtn.innerText = "Send Message";
+        submitBtn.disabled = false;
+        
+        // Clear status message after 7 seconds
+        setTimeout(() => {
+          formStatus.innerText = "";
+        }, 7000);
+      });
+  });
+}
 });     

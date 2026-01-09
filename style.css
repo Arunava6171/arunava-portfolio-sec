@@ -115,7 +115,7 @@ body[data-theme="light"] {
   --text-secondary: #938e8e;
   --accent-color: #007bff; /* A nice blue for light theme contrast */
   --shadow-color: rgba(0, 0, 0, 0.1);
-  --border-color: #dddddd;
+  --border-color: #121212;
 }
 
 * {
